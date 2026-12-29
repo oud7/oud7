@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @oud7
 - 👀 I’m interested in learning new things
-- 🌱 I’m currently learning coding 
+- 🌱 I’m currently doing projects
 - 💞️ I’m looking to collaborate on cybersecurity
 - 📫 How to reach me. This is my email address: wa3d.aridi@gmail.com
 - 😄 Pronouns: ...
